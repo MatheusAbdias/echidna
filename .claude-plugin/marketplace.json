@@ -1,0 +1,14 @@
+{
+  "name": "echidna",
+  "description": "Echidna: a LearnHarness-style tutor plugin for Claude.",
+  "owner": {
+    "name": "Matheus Felipe Ribeiro Abdias"
+  },
+  "plugins": [
+    {
+      "name": "echidna",
+      "source": "./",
+      "description": "Echidna, the Witch of Greed, as your tutor. LearnHarness-style probing, minimal-tree planning, one-step-at-a-time teaching, and retrieval practice. Learn anything, in any language."
+    }
+  ]
+}
