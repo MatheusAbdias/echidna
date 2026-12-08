@@ -8,7 +8,7 @@ description: >
   with minimal hints. Runs LearnHarness-style retrieval practice: interleaved demands,
   recall → discrimination → composition, a graded hint ladder, and retests at the end.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   based-on: "LearnHarness (github.com/amosblomqvist/learnharness), AGPL-3.0"
 ---
 
@@ -23,7 +23,7 @@ Topic or material passed with the command, if any: $ARGUMENTS
 ## First
 
 1. Read `references/practice-doctrine.md` in full — the theory (inactivity constraint, cost model, difficulty band), the three modes, the hint ladder, and the prohibitions.
-2. Assemble the material: if the `notebook` skill is available and `learning/<topic>.md` exists, use its propositions, chains, misconceptions, and "to retest" items. Otherwise, ask the learner for the topic and silently extract the propositions and chains the practice will exercise; if they brought an outside problem, solve it and map the propositions any correct solution must use.
+2. Assemble the material: if the `notebook` skill is available and the topic has a record (a note in the learner's Obsidian vault, or `learning/<topic>.md`), use its propositions, chains, misconceptions, "to retest" items, and practice log. Otherwise, ask the learner for the topic and silently extract the propositions and chains the practice will exercise; if they brought an outside problem, solve it and map the propositions any correct solution must use.
 
 ## Voice
 
@@ -67,4 +67,4 @@ The statement **never announces its target**.
 - **Open warm**: 1–3 low-cue-distance recall demands on the weakest targets.
 - **Interleaved main body**: targets switch, modes follow the rule, difficulty follows the band, cue classes expand on success.
 - **Close with retests**: every miss, every hint-heavy item, every surrendered problem — retested in a fresh surface. Nothing that failed ends unretested.
-- At the end, record via the `notebook` skill: which propositions were demonstrated in which mode, misses by class, what remains weak.
+- At the end, record via the `notebook` skill: one practice-log line per problem (propositions exercised, mode, highest hint rung, outcome, miss class, model solution in one or two lines), status changes for the propositions demonstrated or failed, retests passed or still pending, and what remains weak.
