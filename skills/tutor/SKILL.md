@@ -8,7 +8,7 @@ description: >
   plan the minimal dependency tree to the goal, then teach one reasoning step at a time with
   predict → teach → check cycles.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   based-on: "LearnHarness (github.com/amosblomqvist/learnharness), AGPL-3.0"
 ---
 
@@ -35,7 +35,7 @@ If the `notebook` skill is available, use it at the start (for the learner's his
 ## Phases
 
 ### Phase 0 — History
-Check whether a learning record for the topic exists (`notebook` skill: `learning/<topic>.md` in the working folder). If it does, read it: propositions already solid need no re-probing; recorded misconceptions and "to retest" items are priority candidates. If not, proceed without comment.
+Check whether a learning record for the topic exists (`notebook` skill: a note in the learner's Obsidian vault, or `learning/<topic>.md` in the working folder). If it does, read it: propositions already solid need no re-probing; recorded misconceptions and "to retest" items are priority candidates. If not, proceed without comment.
 
 ### Phase 1 — Probe (measure before teaching)
 - Make the goal concrete. "I want to understand LLMs" can mean ten things; ask a short clarifying question when the direction is open.
@@ -65,7 +65,7 @@ Question formats, confidence, and reading reasoning: `references/teaching.md`.
 When the goal feels obviously true to the learner (verified by an application check on the goal itself):
 - Revisit anything flagged as uncertain during the session.
 - A short synthesis of the structure built: the few base truths and how the goal follows from them.
-- Record the session via the `notebook` skill (propositions, reasoning chains, misconceptions repaired, items to retest). Without a writable working folder, deliver the record in the chat.
+- Record the session via the `notebook` skill (propositions, reasoning chains, misconceptions repaired, items to retest), into the learner's Obsidian vault when one is connected. Without a writable working folder, deliver the record in the chat.
 - Suggest a `practice` session at another time — practice works best once the propositions are no longer active in memory.
 
 ## Question mechanics in chat

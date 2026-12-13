@@ -20,14 +20,14 @@ Or download the repository as a zip, rename it to `echidna.plugin`, and add it i
 |---|---|---|
 | `tutor` | `/tutor <topic>` or "teach me X" | **Probes** what you already understand (floor and ceiling, binary-search style), **plans** the minimal dependency tree to your goal (a mermaid map), and **teaches** one reasoning step at a time in a *predict → teach → check* cycle, repairing misses before moving on. |
 | `practice` | `/practice <topic>` or "quiz me on X" | **Retrieval practice**: interleaved problems that never announce their target, recall → discrimination → composition modes, an R0–R5 hint ladder (one rung per request), and retests at the end. Also works for an exam problem you're stuck on. |
-| `notebook` | `/notebook` or "what have I learned about X?" | Reads and updates the persistent record in `learning/<topic>.md`: propositions, reasoning chains, misconceptions, and items to retest. |
+| `notebook` | `/notebook` or "what have I learned about X?" | Reads and updates the persistent record of each topic: propositions, reasoning chains, misconceptions, practice log, and items to retest. In an Obsidian vault it writes one note per topic following the vault's own template and conventions; in any other folder, `learning/<topic>.md`. |
 
 ## Getting the most out of it
 
 - Answer **thinking out loud** — your reasoning is the main data, more than the option you pick.
 - Give your **confidence** (0–100%). "I don't know" is a valid answer, distinct from a wrong one.
 - Practice on a different day from the lesson: it works best once the ideas are no longer "active" in memory.
-- Connect a working folder so the notebook persists across conversations.
+- Connect your Obsidian vault (or any working folder) so the notebook persists across conversations. In a vault, records go to the folder new notes go to, use your template, and link to your tag notes.
 
 ## Differences from the LearnHarness app
 

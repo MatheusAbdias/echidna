@@ -1,6 +1,6 @@
 {
   "name": "echidna",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Echidna, the Witch of Greed, whose greed is for knowledge, as your tutor. Built on the LearnHarness methodology: probes what you already understand, plans the minimal dependency tree to your goal, teaches one reasoning step at a time (predict → teach → check), and runs retrieval-practice sessions. Learn anything, in any language.",
   "author": { "name": "Matheus Felipe Ribeiro Abdias" },
   "license": "AGPL-3.0-only",

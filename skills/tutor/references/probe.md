@@ -12,7 +12,7 @@ A topic request says what the learner wants to learn, not what they already unde
 
 ## Use the evidence that already exists
 
-- The record in `learning/<topic>.md` (`notebook` skill), earlier sessions, material the learner attached or referenced.
+- The topic's record (`notebook` skill: a note in the learner's Obsidian vault, or `learning/<topic>.md`), other notes in the vault on the topic, earlier sessions, material the learner attached or referenced.
 - Strands already known to be solid need no re-probing.
 - If the learner doesn't know the terrain, record that the goal starts with orientation — don't teach the terrain during the probe.
 - If they reference a file, read the file rather than relying on their description of it.
